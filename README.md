@@ -34,14 +34,16 @@ The platform integrates AI-powered health assistance, medical scanning, appointm
 
 ## 🛠️ Technology Stack
 
-*Add the exact technologies used in your project.*
-
-- Frontend: [Your Technology]
-- Backend: [Your Technology]
-- Database: [Your Technology]
-- AI Integration: [Your AI Model/API]
-- Voice Recognition: [Your Technology]
-- Image Processing: [Your Technology]
+- Frontend: React.js, HTML5, CSS3, JavaScript, Tailwind CSS
+- Backend: Python, FastAPI / Flask, Node.js
+- Database: MongoDB / MySQL / PostgreSQL
+- AI Integration: OpenAI API, Google Gemini API, or Hugging Face Transformers
+- Voice Recognition: Web Speech API, Speech-to-Text (STT)
+- Image Processing: OpenCV, Pillow, TensorFlow
+- Authentication: JWT, OAuth 2.0
+- API Integration: REST APIs
+- Version Control: Git, GitHub
+- Deployment: Vercel, Render
 
 ## 💡 Project Highlights
 
